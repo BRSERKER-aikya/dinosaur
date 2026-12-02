@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinosaurs of Land, Water & Sky — Deep Research on T. rex</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@400;700&family=Courier+Prime&family=Playfair+Display:wght@700&display=swap');
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: #0b0e14;
+            color: #e6edf3;
+            font-family: 'Roboto', Arial, sans-serif;
+            line-height: 1.65;
+        }
+
+        header {
+            background: linear-gradient(135deg, #12151c, #1a1f2b);
+            padding: 25px 20px;
+            text-align: center;
+            border-bottom: 4px solid #ff6b35;
+        }
+
+        h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 2.5rem;
+            color: #ff6b35;
+            text-shadow: 0 0 18px rgba(255, 107, 53, 0.55);
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #8b949e;
+            margin-top: 8px;
+        }
+
+        /* Marquee */
+        .marquee-box {
+            background: #161b22;
+            border-top: 2px solid #30363d;
+            border-bottom: 2px solid #30363d;
+            padding: 11px 0;
+        }
+
+        marquee {
+            font-family: 'Courier Prime', monospace;
+            font-size: 1.1rem;
+            color: #58a6ff;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 1180px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        /* Frames */
+        .frame {
+            background: #161b22;
+            border: 3px solid #30363d;
+            border-radius: 10px;
+            padding: 26px;
+            margin-bottom: 32px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.45);
+        }
+
+        .frame-title {
+            font-family: 'Orbitron', sans-serif;
+            color: #ff6b35;
+            border-bottom: 2px solid #30363d;
+            padding-bottom: 10px;
+            margin-bottom: 18px;
+        }
+
+        h2 { font-family: 'Playfair Display', serif; color: #58a6ff; margin-bottom: 12px; }
+        h3 { font-family: 'Orbitron', sans-serif; color: #f0883e; font-size: 1.25rem; margin: 18px 0 10px; }
+
+        /* Species cards */
+        .species-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .species-card {
+            background: #0d1117;
+            border: 2px solid #30363d;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .species-card:hover {
+            transform: translateY(-6px);
+            border-color: #ff6b35;
+        }
+
+        .species-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background: #21262d;
+        }
+
+        .species-info { padding: 16px; }
+
+        .species-name {
+            font-family: 'Orbitron', sans-serif;
+            font-size: 1.2rem;
+            color: #ff6b35;
+            margin-bottom: 4px;
+        }
+
+        .time-label {
+            font-family: 'Courier Prime', monospace;
+            color: #8b949e;
+            font-size: 0.92rem;
+            margin-bottom: 10px;
+        }
+
+        .info-list {
+            font-size: 0.95rem;
+            margin: 10px 0;
+        }
+
+        .info-list li { margin-bottom: 5px; }
+
+        a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        a:hover { color: #79c0ff; text-decoration: underline; }
+
+        /* Deep T-rex section */
+        .trex-frame {
+            border-color: #ff6b35;
+            background: linear-gradient(180deg, #161b22, #1c140c);
+        }
+
+        .trex-frame img {
+            width: 100%;
+            max-height: 380px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 2px solid #30363d;
+            margin: 15px 0;
+        }
+
+        .fact-box {
+            background: #21262d;
+            border-left: 5px solid #ff6b35;
+            padding: 16px 20px;
+            margin: 18px 0;
+            font-family: 'Courier Prime', monospace;
+            font-size: 0.98rem;
+        }
+
+        .note {
+            background: #21262d;
+            border-left: 4px solid #58a6ff;
+            padding: 12px 16px;
+            margin: 15px 0;
+            font-size: 0.95rem;
+        }
+
+        ul, ol { padding-left: 22px; }
+        ul li, ol li { margin-bottom: 7px; }
+
+        footer {
+            text-align: center;
+            padding: 28px 15px;
+            background: #010409;
+            border-top: 3px solid #30363d;
+            font-family: 'Courier Prime', monospace;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🦕 Dinosaurs of Land • Water • Sky</h1>
+    <div class="subtitle">Complete Guide with Deep Scientific Research on Tyrannosaurus rex</div>
+</header>
+
+<!-- Marquee Animation -->
+<div class="marquee-box">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+        🦖 Land: T. rex • Triceratops • Stegosaurus • Velociraptor &nbsp;&nbsp;|&nbsp;&nbsp;
+        🌊 Water: Mosasaurus • Plesiosaurs &nbsp;&nbsp;|&nbsp;&nbsp;
+        🦅 Sky: Pteranodon • Quetzalcoatlus &nbsp;&nbsp;|&nbsp;&nbsp;
+        Deep research on the King of the Dinosaurs — Tyrannosaurus rex!
+    </marquee>
+</div>
+
+<div class="container">
+
+    <!-- Introduction Frame -->
+    <div class="frame">
+        <h2 class="frame-title">Introduction to the Mesozoic World</h2>
+        <p>
+            During the Mesozoic Era (252–66 million years ago), Earth was ruled by three major groups of reptiles:
+        </p>
+        <ol>
+            <li><strong>Dinosaurs</strong> – Dominant land animals</li>
+            <li><strong>Marine Reptiles</strong> – Rulers of the ancient oceans</li>
+            <li><strong>Pterosaurs</strong> – Masters of the sky (flying reptiles)</li>
+        </ol>
+        <div class="note">
+            <strong>Note:</strong> True dinosaurs lived only on land. Marine reptiles and pterosaurs are not dinosaurs, 
+            but they lived at the same time and are often studied together.
+        </div>
+        <p>Source: <a href="https://en.wikipedia.org/wiki/Dinosaur" target="_blank">Wikipedia – Dinosaur</a></p>
+    </div>
+
+    <!-- ===================== LAND DINOSAURS ===================== -->
+    <div class="frame">
+        <h2 class="frame-title">🦖 Land Dinosaurs</h2>
+
+        <div class="species-grid">
+
+            <!-- T. rex Card -->
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a6/Tyrannosaurus_by_Mark_P._Witton.png" alt="Tyrannosaurus rex">
+                <div class="species-info">
+                    <div class="species-name">Tyrannosaurus rex</div>
+                    <div class="time-label">Late Cretaceous • 68–66 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> 12.3–13 m long</li>
+                        <li><strong>Weight:</strong> 8.4–9.2 tonnes</li>
+                        <li><strong>Power:</strong> Strongest bite of any land animal</li>
+                        <li><strong>Weapon:</strong> 60 bone-crushing teeth</li>
+                        <li><strong>Food:</strong> Carnivore (hadrosaurs, ceratopsians)</li>
+                        <li><strong>Living:</strong> Western North America</li>
+                        <li><strong>Breeding:</strong> Laid eggs in nests</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Tyrannosaurus" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+
+            <!-- Triceratops -->
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Triceratops_DL.jpg" alt="Triceratops">
+                <div class="species-info">
+                    <div class="species-name">Triceratops</div>
+                    <div class="time-label">Late Cretaceous • 68–66 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> Up to 9 m long</li>
+                        <li><strong>Weight:</strong> 6–12 tonnes</li>
+                        <li><strong>Power:</strong> Extremely strong neck muscles</li>
+                        <li><strong>Weapon:</strong> Three large horns + bony frill</li>
+                        <li><strong>Food:</strong> Herbivore (low plants)</li>
+                        <li><strong>Living:</strong> Western North America</li>
+                        <li><strong>Breeding:</strong> Laid eggs, lived in herds</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Triceratops" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+
+            <!-- Stegosaurus -->
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d8/Stegosaurus_stenops_Life_Reconstruction.png" alt="Stegosaurus">
+                <div class="species-info">
+                    <div class="species-name">Stegosaurus</div>
+                    <div class="time-label">Late Jurassic • 155–145 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> 7–9 m long</li>
+                        <li><strong>Weight:</strong> 3–5 tonnes</li>
+                        <li><strong>Power:</strong> Strong tail muscles</li>
+                        <li><strong>Weapon:</strong> Spiked tail (thagomizer)</li>
+                        <li><strong>Food:</strong> Herbivore (ferns & low plants)</li>
+                        <li><strong>Living:</strong> North America & Europe</li>
+                        <li><strong>Breeding:</strong> Laid eggs</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Stegosaurus" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+
+            <!-- Velociraptor -->
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Fred_Wierum_Velociraptor.png" alt="Velociraptor">
+                <div class="species-info">
+                    <div class="species-name">Velociraptor</div>
+                    <div class="time-label">Late Cretaceous • ~75–71 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> ~2 m long (turkey-sized)</li>
+                        <li><strong>Weight:</strong> 15–20 kg</li>
+                        <li><strong>Power:</strong> Fast and agile</li>
+                        <li><strong>Weapon:</strong> Large sickle claw on each foot</li>
+                        <li><strong>Food:</strong> Carnivore / small prey</li>
+                        <li><strong>Living:</strong> Mongolia & China</li>
+                        <li><strong>Breeding:</strong> Laid eggs, feathered</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Velociraptor" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+
+            <!-- Diplodocus -->
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/aa/Diplodocus_BW.jpg" alt="Diplodocus">
+                <div class="species-info">
+                    <div class="species-name">Diplodocus</div>
+                    <div class="time-label">Late Jurassic • 154–152 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> 24–27 m long</li>
+                        <li><strong>Weight:</strong> 10–16 tonnes</li>
+                        <li><strong>Power:</strong> Long whip-like tail</li>
+                        <li><strong>Weapon:</strong> Tail used for defense</li>
+                        <li><strong>Food:</strong> Herbivore (high vegetation)</li>
+                        <li><strong>Living:</strong> Western North America</li>
+                        <li><strong>Breeding:</strong> Laid large clutches of eggs</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Diplodocus" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== WATER ===================== -->
+    <div class="frame">
+        <h2 class="frame-title">🌊 Water Giants (Marine Reptiles)</h2>
+        <p>These reptiles dominated the oceans. They are <strong>not true dinosaurs</strong>.</p>
+
+        <div class="species-grid">
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/c/cd/Mosasaurus_lemonnieri.png" alt="Mosasaurus">
+                <div class="species-info">
+                    <div class="species-name">Mosasaurus</div>
+                    <div class="time-label">Late Cretaceous • 82–66 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> 11–17 m long</li>
+                        <li><strong>Weight:</strong> Up to 15+ tonnes</li>
+                        <li><strong>Power:</strong> Extremely powerful jaws</li>
+                        <li><strong>Weapon:</strong> Sharp conical teeth + strong bite</li>
+                        <li><strong>Food:</strong> Carnivore (fish, sharks, other reptiles)</li>
+                        <li><strong>Living:</strong> Worldwide oceans</li>
+                        <li><strong>Breeding:</strong> Gave live birth (viviparous)</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Mosasaurus" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+        </div>
+
+        <h3>Other important marine reptiles</h3>
+        <ul>
+            <li><strong>Plesiosaurus</strong> – Long neck, four flippers</li>
+            <li><strong>Ichthyosaurus</strong> – Dolphin-shaped marine reptile</li>
+            <li><strong>Kronosaurus</strong> – Giant short-necked predator</li>
+        </ul>
+        <p>
+            Research links: 
+            <a href="https://en.wikipedia.org/wiki/Mosasaurus" target="_blank">Mosasaurus</a> • 
+            <a href="https://en.wikipedia.org/wiki/Plesiosauria" target="_blank">Plesiosauria</a>
+        </p>
+    </div>
+
+    <!-- ===================== SKY ===================== -->
+    <div class="frame">
+        <h2 class="frame-title">🦅 Sky Giants (Pterosaurs)</h2>
+        <p>Pterosaurs were the first vertebrates capable of powered flight. They are <strong>not dinosaurs</strong>.</p>
+
+        <div class="species-grid">
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Pteranodon_TD.png" alt="Pteranodon">
+                <div class="species-info">
+                    <div class="species-name">Pteranodon</div>
+                    <div class="time-label">Late Cretaceous • 86–84 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> Wingspan 5–7 m</li>
+                        <li><strong>Weight:</strong> 20–50 kg</li>
+                        <li><strong>Power:</strong> Excellent soaring ability</li>
+                        <li><strong>Weapon:</strong> Long toothless beak</li>
+                        <li><strong>Food:</strong> Fish (piscivore)</li>
+                        <li><strong>Living:</strong> North American coastal areas</li>
+                        <li><strong>Breeding:</strong> Laid eggs on land</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Pteranodon" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+
+            <div class="species-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Quetzalcoatlus_by_johnson_mortimer-d9n2bd2.jpg" alt="Quetzalcoatlus">
+                <div class="species-info">
+                    <div class="species-name">Quetzalcoatlus</div>
+                    <div class="time-label">Late Cretaceous • 68–66 million years ago</div>
+                    <ul class="info-list">
+                        <li><strong>Size:</strong> Wingspan 10–12 m</li>
+                        <li><strong>Weight:</strong> 200–250 kg</li>
+                        <li><strong>Power:</strong> One of the largest flying animals ever</li>
+                        <li><strong>Weapon:</strong> Long pointed beak</li>
+                        <li><strong>Food:</strong> Likely small animals & carrion</li>
+                        <li><strong>Living:</strong> North America (inland)</li>
+                        <li><strong>Breeding:</strong> Laid eggs</li>
+                    </ul>
+                    <a href="https://en.wikipedia.org/wiki/Quetzalcoatlus" target="_blank">Wikipedia Source →</a>
+                </div>
+            </div>
+        </div>
+        <p>
+            Research links: 
+            <a href="https://en.wikipedia.org/wiki/Pteranodon" target="_blank">Pteranodon</a> • 
+            <a href="https://en.wikipedia.org/wiki/Quetzalcoatlus" target="_blank">Quetzalcoatlus</a> • 
+            <a href="https://en.wikipedia.org/wiki/Pterosaur" target="_blank">Pterosaur</a>
+        </p>
+    </div>
+
+    <!-- ===================== DEEP RESEARCH ON T. REX ===================== -->
+    <div class="frame trex-frame">
+        <h2 class="frame-title">🔬 Deep Research: Tyrannosaurus rex</h2>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d6/Tyrannosaurus_rex.JPG" alt="Tyrannosaurus rex skeleton">
+
+        <p style="font-family: 'Playfair Display', serif; font-size: 1.15rem;">
+            <em>Tyrannosaurus rex</em> is the most famous and one of the best-studied dinosaurs in the world.
+        </p>
+
+        <h3>1. Species & Discovery</h3>
+        <ul>
+            <li>Scientific name: <strong>Tyrannosaurus rex</strong></li>
+            <li>First major bones discovered by Barnum Brown (1900–1902)</li>
+            <li>Named by Henry Fairfield Osborn in 1905</li>
+            <li>Most complete specimen: “Sue” (discovered 1990)</li>
+        </ul>
+        <p><a href="https://en.wikipedia.org/wiki/Tyrannosaurus#History_of_research" target="_blank">Wikipedia – History of Research</a></p>
+
+        <h3>2. Size, Weight & Power</h3>
+        <div class="fact-box">
+            • Length: 12.3 – 13 metres<br>
+            • Height at hips: 3.7 – 4 metres<br>
+            • Weight: 8.4 – 9.2 metric tonnes<br>
+            • Bite force: 35,000 – 57,000 newtons (strongest of any land animal)
+        </div>
+
+        <h3>3. Weapons & Hunting</h3>
+        <ol>
+            <li>Around 60 large, serrated, banana-shaped teeth</li>
+            <li>Extremely powerful jaw muscles</li>
+            <li>Could crush bone easily</li>
+            <li>Binocular vision and excellent sense of smell</li>
+        </ol>
+
+        <h3>4. Food & Diet</h3>
+        <ul>
+            <li>Primarily a carnivore / apex predator</li>
+            <li>Hunted hadrosaurs, young ceratopsians (Triceratops), and ankylosaurs</li>
+            <li>Also scavenged when opportunity arose</li>
+        </ul>
+
+        <h3>5. Living Environment</h3>
+        <ul>
+            <li>Lived in western North America (island continent of Laramidia)</li>
+            <li>Habitat: floodplains, forests, and coastal areas</li>
+            <li>Climate: warm and humid</li>
+        </ul>
+
+        <h3>6. Breeding & Growth</h3>
+        <ul>
+            <li>Laid eggs in nests (like modern birds and crocodiles)</li>
+            <li>Grew extremely fast during teenage years</li>
+            <li>Reached adult size in about 20 years</li>
+            <li>Lifespan estimated around 28–30 years</li>
+        </ul>
+        <p><a href="https://en.wikipedia.org/wiki/Tyrannosaurus#Paleobiology" target="_blank">Wikipedia – Paleobiology of T. rex</a></p>
+
+        <h3>7. Extinction</h3>
+        <p>
+            Tyrannosaurus rex was one of the last non-avian dinosaurs.  
+            It went extinct 66 million years ago during the Cretaceous–Paleogene extinction event, 
+            mainly caused by the Chicxulub asteroid impact.
+        </p>
+        <p><a href="https://en.wikipedia.org/wiki/Cretaceous%E2%80%93Paleogene_extinction_event" target="_blank">Wikipedia – K-Pg Extinction Event</a></p>
+    </div>
+
+    <!-- Quick Summary -->
+    <div class="frame">
+        <h2 class="frame-title">Quick Summary</h2>
+        <ul>
+            <li>Land was ruled by dinosaurs such as T. rex and Triceratops</li>
+            <li>Oceans were ruled by marine reptiles like Mosasaurus</li>
+            <li>Skies were ruled by pterosaurs like Pteranodon and Quetzalcoatlus</li>
+            <li>All non-avian dinosaurs, marine reptiles, and pterosaurs went extinct 66 million years ago</li>
+            <li>Birds are the only living descendants of dinosaurs</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    Educational HTML page • Land Dinosaurs + Marine Reptiles + Pterosaurs<br>
+    All images from Wikimedia Commons • Wikipedia links after every species & research section<br>
+    Features: Dark background • Frames • Marquee animation • Ordered & Unordered lists • Multiple fonts
+</footer>
+
+</body>
+</html>
